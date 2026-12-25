@@ -82,8 +82,9 @@ button, input, select { font: inherit; color: inherit; }
 .tp-range::-moz-range-track { height: 2px; background: var(--tp-control); }
 .tp-range::-moz-range-progress { height: 2px; background: var(--tp-ink); }
 .tp-range::-moz-range-thumb { width: 12px; height: 12px; border: 2px solid var(--tp-ink); border-radius: 3px; background: var(--tp-canvas); }
-.tp-seg { display: flex; border: 1px solid var(--tp-control); border-radius: var(--tp-r); overflow-x: auto; }
+.tp-seg { display: flex; max-width: 100%; border: 1px solid var(--tp-control); border-radius: var(--tp-r); overflow-x: auto; }
 .tp-seg button { flex: 1 0 auto; min-height: 34px; padding: 0 10px; border: 0; border-right: var(--tp-line); background: transparent; color: var(--tp-ink-2); font-size: 12px; white-space: nowrap; cursor: pointer; }
+.tp-controls .tp-seg button { flex: 1 1 0; padding: 0 6px; font-size: 11.5px; }
 .tp-seg button:last-child { border-right: 0; }
 .tp-seg button:hover { color: var(--tp-ink); }
 .tp-seg button[aria-pressed="true"] { background: var(--tp-active); color: var(--tp-ink); box-shadow: inset 0 -2px var(--tp-ink); }
@@ -116,6 +117,8 @@ button, input, select { font: inherit; color: inherit; }
 .tp-lead { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
 .tp-lead .tp-input { flex: 1 1 220px; }
 .tp-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 14px var(--tp-pad); border-bottom: var(--tp-line); background: var(--tp-panel); }
+.tp-toolbar > div { min-width: 0; max-width: 100%; }
+.tp-toolbar .tp-input { min-width: 0; max-width: 100%; }
 .tp-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 20px var(--tp-pad) 36px; }
 @media (max-width: 960px) {
   .tp-sim, .tp-two-col { grid-template-columns: minmax(0, 1fr); }
@@ -140,7 +143,8 @@ button, input, select { font: inherit; color: inherit; }
   .tp-table, .tp-table tbody, .tp-table tr, .tp-table td { display: block; width: 100%; }
   .tp-table thead { display: none; }
   .tp-table tr { padding: 12px var(--tp-pad); border-bottom: var(--tp-line); }
-  .tp-table td { display: flex; justify-content: space-between; gap: 14px; padding: 3px 0; border: 0; white-space: normal; max-width: none; }
+  .tp-table td { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 3px 0; border: 0; white-space: normal; max-width: none; }
+  .tp-table td:first-child { display: block; margin-bottom: 6px; overflow-wrap: anywhere; }
   .tp-table td::before { content: attr(data-label); color: var(--tp-muted); }
   .tp-table td:first-child::before { content: none; }
 }
@@ -318,20 +322,20 @@ export function renderTokenPulseHtml(catalog: CatalogSnapshot): string {
           <input class="tp-range" id="rTurns" type="range" min="1" max="30" step="1" value="12">
         </div>
         <div class="tp-field">
-          <div class="tp-field__head"><label class="tp-label" for="rSys">System Prompt Tokens</label><output id="oSys">2,000</output></div>
-          <input class="tp-range" id="rSys" type="range" min="0" max="16000" step="250" value="2000">
+          <div class="tp-field__head"><label class="tp-label" for="rSys">System Prompt Tokens</label><output id="oSys">2,500</output></div>
+          <input class="tp-range" id="rSys" type="range" min="0" max="16000" step="250" value="2500">
         </div>
         <div class="tp-field">
-          <div class="tp-field__head"><label class="tp-label" for="rIn">Fresh Input / Turn</label><output id="oIn">350</output></div>
-          <input class="tp-range" id="rIn" type="range" min="50" max="4000" step="50" value="350">
+          <div class="tp-field__head"><label class="tp-label" for="rIn">Fresh Input / Turn</label><output id="oIn">400</output></div>
+          <input class="tp-range" id="rIn" type="range" min="50" max="4000" step="50" value="400">
         </div>
         <div class="tp-field">
-          <div class="tp-field__head"><label class="tp-label" for="rOut">Output / Turn</label><output id="oOut">600</output></div>
-          <input class="tp-range" id="rOut" type="range" min="50" max="4000" step="50" value="600">
+          <div class="tp-field__head"><label class="tp-label" for="rOut">Output / Turn</label><output id="oOut">700</output></div>
+          <input class="tp-range" id="rOut" type="range" min="50" max="4000" step="50" value="700">
         </div>
         <div class="tp-field">
-          <div class="tp-field__head"><label class="tp-label" for="rCache">Prompt Cache Hit Rate</label><output id="oCache">60%</output></div>
-          <input class="tp-range" id="rCache" type="range" min="0" max="90" step="5" value="60">
+          <div class="tp-field__head"><label class="tp-label" for="rCache">Prompt Cache Hit Rate</label><output id="oCache">65%</output></div>
+          <input class="tp-range" id="rCache" type="range" min="0" max="90" step="5" value="65">
         </div>
         <div class="tp-field">
           <div class="tp-field__head"><label class="tp-label" for="rPrice">Your SaaS Price ($/user/mo)</label><output id="oPrice">$29</output></div>
