@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tokenpulse",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "TOKENPULSE_KV",
+      "id": "ac65ea1341e24c25b6962bdc0a648408"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 */12 * * *"]
+  }
+}
