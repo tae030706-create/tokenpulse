@@ -1,11 +1,45 @@
 {
-  "fetchedAt": "2026-12-26T00:36:44.987Z",
-  "totalModels": 481,
+  "fetchedAt": "2026-12-26T12:32:41.481Z",
+  "totalModels": 482,
   "freeModelsCount": 18,
-  "budgetModelsCount": 170,
-  "millionContextCount": 256,
+  "budgetModelsCount": 171,
+  "millionContextCount": 257,
   "medianBlendedPer1M": 0.95,
   "changelog": [
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.2625,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.1038,
+      "newBlendedPer1M": 0.0808,
+      "deltaPct": -22.2,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.15,
+      "newBlendedPer1M": 0.1425,
+      "deltaPct": -5,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
