@@ -1,5 +1,9 @@
 # TokenPulse — Live LLM API & AI Agent Burn-Rate Observatory
 
+[![AI Search Readiness](https://citepulse.wyb-iiqe.workers.dev/badge/tokenpulse.wyb-iiqe.workers.dev.svg)](https://citepulse.wyb-iiqe.workers.dev/r/tokenpulse.wyb-iiqe.workers.dev)
+[![Live Demo](https://img.shields.io/badge/Live_Terminal-tokenpulse.wyb--iiqe.workers.dev-0f766e?style=flat-square)](https://tokenpulse.wyb-iiqe.workers.dev)
+[![Models](https://img.shields.io/badge/OpenRouter_Radar-481_Live_Models-111318?style=flat-square)](https://tokenpulse.wyb-iiqe.workers.dev)
+
 Live financial telemetry terminal modeling **multi-turn AI agent context accumulation**, **prompt-cache savings**, **2-tier model routing**, and **SaaS gross margins** across **480+ live OpenRouter models** — running on **Cloudflare Workers + KV + Cron** with automated **GitHub Actions** 12-hour price-drop tracking.
 
 - **Live App**: [https://tokenpulse.wyb-iiqe.workers.dev](https://tokenpulse.wyb-iiqe.workers.dev)
