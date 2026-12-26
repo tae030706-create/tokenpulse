@@ -1,0 +1,142 @@
+{
+  "fetchedAt": "2026-12-26T00:36:44.987Z",
+  "totalModels": 481,
+  "freeModelsCount": 18,
+  "budgetModelsCount": 170,
+  "millionContextCount": 256,
+  "medianBlendedPer1M": 0.95,
+  "changelog": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0665,
+      "newBlendedPer1M": 0.061,
+      "deltaPct": -8.3,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.105,
+      "newBlendedPer1M": 0.0963,
+      "deltaPct": -8.3,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.0875,
+      "newBlendedPer1M": 1.275,
+      "deltaPct": 17.2,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "type": "new_model",
+      "newBlendedPer1M": 0.525,
+      "detectedAt": "2026-12-25T13:57:46.000Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "type": "new_model",
+      "newBlendedPer1M": 0.0614,
+      "detectedAt": "2026-12-24T04:01:42.000Z"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "type": "new_model",
+      "newBlendedPer1M": 80,
+      "detectedAt": "2026-12-21T21:25:42.000Z"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "type": "new_model",
+      "newBlendedPer1M": 4,
+      "detectedAt": "2026-12-21T18:22:39.000Z"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "type": "new_model",
+      "newBlendedPer1M": 8,
+      "detectedAt": "2026-12-21T18:22:39.000Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "type": "new_model",
+      "newBlendedPer1M": 2,
+      "detectedAt": "2026-12-21T18:22:38.000Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "type": "new_model",
+      "newBlendedPer1M": 4,
+      "detectedAt": "2026-12-21T18:22:38.000Z"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "type": "new_model",
+      "newBlendedPer1M": 0.1,
+      "detectedAt": "2026-12-21T16:14:37.000Z"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "type": "new_model",
+      "newBlendedPer1M": 0,
+      "detectedAt": "2026-12-19T02:07:52.000Z"
+    },
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "Prime Intellect: INTELLECT-4",
+      "type": "new_model",
+      "newBlendedPer1M": 0.175,
+      "detectedAt": "2026-12-19T02:07:52.000Z"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "type": "new_model",
+      "newBlendedPer1M": 0.525,
+      "detectedAt": "2026-12-18T21:52:37.000Z"
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Google: Gemini Helium (batch)",
+      "type": "new_model",
+      "newBlendedPer1M": 1.5,
+      "detectedAt": "2026-12-18T16:45:38.000Z"
+    },
+    {
+      "id": "~google/gemini-helium-latest",
+      "name": "Google: Gemini Helium Latest",
+      "type": "new_model",
+      "newBlendedPer1M": 3,
+      "detectedAt": "2026-12-18T16:45:38.000Z"
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Google: Gemini Helium",
+      "type": "new_model",
+      "newBlendedPer1M": 3,
+      "detectedAt": "2026-12-18T16:45:38.000Z"
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "type": "new_model",
+      "newBlendedPer1M": 0.0615,
+      "detectedAt": "2026-12-17T15:51:29.000Z"
+    }
+  ]
+}
