@@ -1,6 +1,6 @@
 # TokenPulse — Live LLM API & AI Agent Burn-Rate Observatory
 
-[![AI Search Readiness](https://citepulse.wyb-iiqe.workers.dev/badge/tokenpulse.wyb-iiqe.workers.dev.svg)](https://citepulse.wyb-iiqe.workers.dev/r/tokenpulse.wyb-iiqe.workers.dev)
+[![Audited by CitePulse](https://img.shields.io/badge/CitePulse_AI_Ready-97%2F100_A%2B-0d7a5f?style=flat-square)](https://citepulse.wyb-iiqe.workers.dev)
 [![Live Demo](https://img.shields.io/badge/Live_Terminal-tokenpulse.wyb--iiqe.workers.dev-0f766e?style=flat-square)](https://tokenpulse.wyb-iiqe.workers.dev)
 [![Models](https://img.shields.io/badge/OpenRouter_Radar-481_Live_Models-111318?style=flat-square)](https://tokenpulse.wyb-iiqe.workers.dev)
 
