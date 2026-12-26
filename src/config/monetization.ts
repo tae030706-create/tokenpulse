@@ -18,7 +18,7 @@ export const MONETIZATION_CONFIG = {
 
   // 1) Impulse Developer Pass ($15 one-time)
   proPassPrice: "$15",
-  proPassCheckoutUrl: "", // e.g. Stripe Payment Link / Polar.sh / Gumroad
+  proPassCheckoutUrl: "https://buy.polar.sh/polar_cl_08bk2GH2sYl5FKCMgt0aRK8C3r49bB8lWk5tB0QTNSp",
 
   // 2) Monthly B2B Sponsor Slot ($199/mo)
   sponsorPrice: "$199/mo",
