@@ -1,0 +1,207 @@
+{
+  "fetchedAt": "2026-12-27T00:34:20.656Z",
+  "totalModels": 486,
+  "freeModelsCount": 18,
+  "budgetModelsCount": 177,
+  "millionContextCount": 255,
+  "medianBlendedPer1M": 0.9,
+  "changelog": [
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 8,
+      "newBlendedPer1M": 4,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 8,
+      "newBlendedPer1M": 4,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.2625,
+      "newBlendedPer1M": 0.1312,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "name": "Qwen: Qwen3.8 27B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.535,
+      "newBlendedPer1M": 0.605,
+      "deltaPct": 13.1,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.2825,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.3,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.29,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "openai/gpt-oss-120b:tee",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.1575,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.155,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1,
+      "newBlendedPer1M": 0.1725,
+      "deltaPct": 72.5,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.03,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.2625,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.1038,
+      "newBlendedPer1M": 0.0808,
+      "deltaPct": -22.2,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.15,
+      "newBlendedPer1M": 0.1425,
+      "deltaPct": -5,
+      "detectedAt": "2026-12-26T12:32:41.481Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0665,
+      "newBlendedPer1M": 0.061,
+      "deltaPct": -8.3,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.105,
+      "newBlendedPer1M": 0.0963,
+      "deltaPct": -8.3,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.0875,
+      "newBlendedPer1M": 1.275,
+      "deltaPct": 17.2,
+      "detectedAt": "2026-12-26T00:36:44.987Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "type": "new_model",
+      "newBlendedPer1M": 0.525,
+      "detectedAt": "2026-12-25T13:57:46.000Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "type": "new_model",
+      "newBlendedPer1M": 0.0614,
+      "detectedAt": "2026-12-24T04:01:42.000Z"
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "type": "new_model",
+      "newBlendedPer1M": 80,
+      "detectedAt": "2026-12-21T21:25:42.000Z"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "type": "new_model",
+      "newBlendedPer1M": 4,
+      "detectedAt": "2026-12-21T18:22:39.000Z"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "type": "new_model",
+      "newBlendedPer1M": 8,
+      "detectedAt": "2026-12-21T18:22:39.000Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "type": "new_model",
+      "newBlendedPer1M": 2,
+      "detectedAt": "2026-12-21T18:22:38.000Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "type": "new_model",
+      "newBlendedPer1M": 4,
+      "detectedAt": "2026-12-21T18:22:38.000Z"
+    }
+  ]
+}
