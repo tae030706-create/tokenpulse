@@ -1,0 +1,233 @@
+{
+  "fetchedAt": "2026-12-28T00:37:43.261Z",
+  "totalModels": 487,
+  "freeModelsCount": 18,
+  "budgetModelsCount": 174,
+  "millionContextCount": 256,
+  "medianBlendedPer1M": 0.912,
+  "changelog": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0437,
+      "newBlendedPer1M": 0.051,
+      "deltaPct": 16.7,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.7303,
+      "newBlendedPer1M": 0.7092,
+      "deltaPct": -2.9,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.2625,
+      "newBlendedPer1M": 0.1312,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.105,
+      "newBlendedPer1M": 0.147,
+      "deltaPct": 40,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "name": "Qwen: Qwen3.8 27B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.605,
+      "newBlendedPer1M": 0.535,
+      "deltaPct": -11.6,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0438,
+      "newBlendedPer1M": 0.0775,
+      "deltaPct": 76.9,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0808,
+      "newBlendedPer1M": 0.0573,
+      "deltaPct": -29.1,
+      "detectedAt": "2026-12-28T00:37:43.261Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.2625,
+      "newBlendedPer1M": 1.05,
+      "deltaPct": 300,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.525,
+      "newBlendedPer1M": 0.5175,
+      "deltaPct": -1.4,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "type": "new_model",
+      "newBlendedPer1M": 0.525,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0572,
+      "newBlendedPer1M": 0.0437,
+      "deltaPct": -23.6,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.3,
+      "newBlendedPer1M": 2.4625,
+      "deltaPct": 89.4,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 4,
+      "newBlendedPer1M": 5.4,
+      "deltaPct": 35,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 4,
+      "newBlendedPer1M": 5.4,
+      "deltaPct": 35,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0963,
+      "newBlendedPer1M": 0.105,
+      "deltaPct": 9,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.4325,
+      "newBlendedPer1M": 0.525,
+      "deltaPct": 21.4,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.4835,
+      "newBlendedPer1M": 3.0125,
+      "deltaPct": 103.1,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.9375,
+      "newBlendedPer1M": 3.0125,
+      "deltaPct": 55.5,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.3,
+      "newBlendedPer1M": 2.24,
+      "deltaPct": 646.7,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "openai/gpt-oss-120b:tee",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1575,
+      "newBlendedPer1M": 0.215,
+      "deltaPct": 36.5,
+      "detectedAt": "2026-12-27T12:32:48.183Z"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 8,
+      "newBlendedPer1M": 4,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 8,
+      "newBlendedPer1M": 4,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.2625,
+      "newBlendedPer1M": 0.1312,
+      "deltaPct": -50,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "name": "Qwen: Qwen3.8 27B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.535,
+      "newBlendedPer1M": 0.605,
+      "deltaPct": 13.1,
+      "detectedAt": "2026-12-27T00:34:20.656Z"
+    }
+  ]
+}
