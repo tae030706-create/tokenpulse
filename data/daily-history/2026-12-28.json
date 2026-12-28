@@ -1,11 +1,74 @@
 {
-  "fetchedAt": "2026-12-28T00:37:43.261Z",
+  "fetchedAt": "2026-12-28T12:43:57.291Z",
   "totalModels": 487,
   "freeModelsCount": 18,
-  "budgetModelsCount": 174,
+  "budgetModelsCount": 173,
   "millionContextCount": 256,
   "medianBlendedPer1M": 0.912,
   "changelog": [
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Meta: Muse Glimmer 1.5",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.5175,
+      "newBlendedPer1M": 0.525,
+      "deltaPct": 1.4,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.147,
+      "newBlendedPer1M": 0.105,
+      "deltaPct": -28.6,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "name": "inclusionAI: Ling 3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1125,
+      "newBlendedPer1M": 0.6,
+      "deltaPct": 433.3,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0844,
+      "newBlendedPer1M": 0.1125,
+      "deltaPct": 33.3,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0573,
+      "newBlendedPer1M": 0.0993,
+      "deltaPct": 73.3,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
+    {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "name": "Venice: Uncensored",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1875,
+      "newBlendedPer1M": 0.375,
+      "deltaPct": 100,
+      "detectedAt": "2026-12-28T12:43:57.291Z"
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -165,69 +228,6 @@
       "newBlendedPer1M": 3.0125,
       "deltaPct": 103.1,
       "detectedAt": "2026-12-27T12:32:48.183Z"
-    },
-    {
-      "id": "z-ai/glm-5.1:tee",
-      "name": "Z.ai: GLM 5.1 (TEE)",
-      "type": "price_increase",
-      "oldBlendedPer1M": 1.9375,
-      "newBlendedPer1M": 3.0125,
-      "deltaPct": 55.5,
-      "detectedAt": "2026-12-27T12:32:48.183Z"
-    },
-    {
-      "id": "deepseek/deepseek-v3.2:tee",
-      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
-      "type": "price_increase",
-      "oldBlendedPer1M": 0.3,
-      "newBlendedPer1M": 2.24,
-      "deltaPct": 646.7,
-      "detectedAt": "2026-12-27T12:32:48.183Z"
-    },
-    {
-      "id": "openai/gpt-oss-120b:tee",
-      "name": "OpenAI: gpt-oss-120b (TEE)",
-      "type": "price_increase",
-      "oldBlendedPer1M": 0.1575,
-      "newBlendedPer1M": 0.215,
-      "deltaPct": 36.5,
-      "detectedAt": "2026-12-27T12:32:48.183Z"
-    },
-    {
-      "id": "~moonshotai/kimi-pro-latest:tee",
-      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-      "type": "price_drop",
-      "oldBlendedPer1M": 8,
-      "newBlendedPer1M": 4,
-      "deltaPct": -50,
-      "detectedAt": "2026-12-27T00:34:20.656Z"
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:tee",
-      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-      "type": "price_drop",
-      "oldBlendedPer1M": 8,
-      "newBlendedPer1M": 4,
-      "deltaPct": -50,
-      "detectedAt": "2026-12-27T00:34:20.656Z"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "type": "price_drop",
-      "oldBlendedPer1M": 0.2625,
-      "newBlendedPer1M": 0.1312,
-      "deltaPct": -50,
-      "detectedAt": "2026-12-27T00:34:20.656Z"
-    },
-    {
-      "id": "qwen/qwen3.8-27b",
-      "name": "Qwen: Qwen3.8 27B",
-      "type": "price_increase",
-      "oldBlendedPer1M": 0.535,
-      "newBlendedPer1M": 0.605,
-      "deltaPct": 13.1,
-      "detectedAt": "2026-12-27T00:34:20.656Z"
     }
   ]
 }
