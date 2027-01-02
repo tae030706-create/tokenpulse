@@ -1,0 +1,233 @@
+{
+  "fetchedAt": "2027-01-02T04:42:25.594Z",
+  "totalModels": 481,
+  "freeModelsCount": 18,
+  "budgetModelsCount": 171,
+  "millionContextCount": 254,
+  "medianBlendedPer1M": 0.993,
+  "changelog": [
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "type": "price_drop",
+      "oldBlendedPer1M": 2,
+      "newBlendedPer1M": 1,
+      "deltaPct": -50,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.245,
+      "newBlendedPer1M": 0.0975,
+      "deltaPct": -60.2,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "type": "price_drop",
+      "oldBlendedPer1M": 3.0125,
+      "newBlendedPer1M": 1.8275,
+      "deltaPct": -39.3,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0894,
+      "newBlendedPer1M": 0.0548,
+      "deltaPct": -38.7,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0922,
+      "newBlendedPer1M": 0.0688,
+      "deltaPct": -25.4,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1225,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 114.3,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.025,
+      "newBlendedPer1M": 0.0575,
+      "deltaPct": 130,
+      "detectedAt": "2027-01-02T04:42:25.594Z"
+    },
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "type": "new_model",
+      "newBlendedPer1M": 2,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0615,
+      "newBlendedPer1M": 0.123,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.123,
+      "newBlendedPer1M": 0.246,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.2625,
+      "newBlendedPer1M": 0.1312,
+      "deltaPct": -50,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.75,
+      "newBlendedPer1M": 1.5,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.65,
+      "newBlendedPer1M": 3.3,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.7-flash:batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.75,
+      "newBlendedPer1M": 1.5,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "name": "Google: Gemini 3.7 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.5,
+      "newBlendedPer1M": 3,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.6-flash:batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.75,
+      "newBlendedPer1M": 1.5,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "name": "Google: Gemini 3.6 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 1.5,
+      "newBlendedPer1M": 3,
+      "deltaPct": 100,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.2175,
+      "newBlendedPer1M": 0.1025,
+      "deltaPct": -52.9,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.0575,
+      "newBlendedPer1M": 0.025,
+      "deltaPct": -56.5,
+      "detectedAt": "2027-01-01T19:24:25.491Z"
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.6593,
+      "newBlendedPer1M": 0.6132,
+      "deltaPct": -7,
+      "detectedAt": "2027-01-01T05:11:09.890Z"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.1312,
+      "newBlendedPer1M": 0.2625,
+      "deltaPct": 100.1,
+      "detectedAt": "2027-01-01T05:11:09.890Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "type": "price_increase",
+      "oldBlendedPer1M": 0.0975,
+      "newBlendedPer1M": 0.245,
+      "deltaPct": 151.3,
+      "detectedAt": "2027-01-01T05:11:09.890Z"
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 1.1375,
+      "newBlendedPer1M": 1.04,
+      "deltaPct": -8.6,
+      "detectedAt": "2027-01-01T05:11:09.890Z"
+    },
+    {
+      "id": "qwen/qwen3.5-27b",
+      "name": "Qwen: Qwen3.5-27B",
+      "type": "price_drop",
+      "oldBlendedPer1M": 0.845,
+      "newBlendedPer1M": 0.5363,
+      "deltaPct": -36.5,
+      "detectedAt": "2027-01-01T05:11:09.890Z"
+    }
+  ]
+}
